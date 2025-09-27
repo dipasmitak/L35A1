@@ -1,0 +1,6 @@
+print("Water Pollution")
+print("Water pollution is the contamination of water bodies, like rivers, lakes, and oceans, by harmful substances such as chemicals, waste, and pathogens from human activities like industrial discharge, agricultural runoff, and untreated sewage. ")
+print("This contamination degrades water quality, making it unsafe for humans and killing aquatic life by disrupting ecosystems.")
+print("Water pollution also causes many health issues like stomach problem.")
+print("Sources can be direct, like factory waste, or indirect, like agricultural pesticides washing into water.")
+print("Addressing water pollution requires preventing waste disposal, managing agricultural practices, and treating wastewater to protect human health and the environment.")
